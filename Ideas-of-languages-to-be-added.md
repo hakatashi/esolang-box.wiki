@@ -10,3 +10,9 @@
   * https://kimiyuki.net/blog/2016/12/01/ctf-esolang-challenges-list/
   * https://github.com/ctfs/write-ups-2016/tree/master/abctf-2016/ppc/qset1-100
 * CPL (圏論プログラミング言語)
+* https://github.com/stestoltz/Width
+* https://github.com/aaronduino/asciidots
+* Swift
+* Hack
+* Rust
+* EDSAC? https://github.com/nishio/EDSAC-on-browser
