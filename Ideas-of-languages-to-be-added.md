@@ -6,3 +6,7 @@
 * http://esolangs.org/wiki/3D
 * ? http://esolangs.org/wiki/Light_Pattern
 * https://github.com/lvivtotoro/lolo
+* QSet
+  * https://kimiyuki.net/blog/2016/12/01/ctf-esolang-challenges-list/
+  * https://github.com/ctfs/write-ups-2016/tree/master/abctf-2016/ppc/qset1-100
+* CPL (圏論プログラミング言語)
