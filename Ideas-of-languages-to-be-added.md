@@ -16,3 +16,5 @@
 * Hack
 * Rust
 * EDSAC? https://github.com/nishio/EDSAC-on-browser
+* https://github.com/aaronryank/cubically
+* https://github.com/DylanMeeus/ImageF-ck
