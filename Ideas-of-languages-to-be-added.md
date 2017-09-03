@@ -18,3 +18,5 @@
 * EDSAC? https://github.com/nishio/EDSAC-on-browser
 * https://github.com/aaronryank/cubically
 * https://github.com/DylanMeeus/ImageF-ck
+* Sceql http://esolangs.org/wiki/Sceql https://web.archive.org/web/20160416214517/http://esoteric.voxelperfect.net/files/sceql/impl/sceql-0.1.c
+* http://esolangs.org/wiki/Eodermdrome
