@@ -22,3 +22,6 @@
 * http://esolangs.org/wiki/Eodermdrome
 * https://github.com/nefo-mi/Typhon
 * Unefunge, Trefunge http://catseye.tc/view/funge-98/doc/funge98.markdown
+* LLVM IR
+* C-- https://www.wikiwand.com/en/C--
+* Standard ML
