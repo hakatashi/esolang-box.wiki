@@ -21,3 +21,4 @@
 * Sceql http://esolangs.org/wiki/Sceql https://web.archive.org/web/20160416214517/http://esoteric.voxelperfect.net/files/sceql/impl/sceql-0.1.c
 * http://esolangs.org/wiki/Eodermdrome
 * https://github.com/nefo-mi/Typhon
+* Unefunge, Trefunge http://catseye.tc/view/funge-98/doc/funge98.markdown
