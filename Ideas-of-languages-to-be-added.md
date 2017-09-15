@@ -25,5 +25,6 @@
 * LLVM IR
 * C-- https://www.wikiwand.com/en/C--
 * Standard ML
+* Fish shell
 * es shell https://wryun.github.io/es-shell/
 * https://esolangs.org/wiki/Braincopter
