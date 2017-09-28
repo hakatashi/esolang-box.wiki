@@ -30,3 +30,4 @@
 * https://esolangs.org/wiki/Braincopter
 * WebAssembly
 * WebAssembly AST
+* RubyVM bytecode
