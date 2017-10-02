@@ -33,4 +33,4 @@
 * RubyVM bytecode
 * Pxem https://github.com/wktk/rpxem
 * Whenever http://www.dangermouse.net/esoteric/whenever.html
-* JSFuck (any 6 characters are chosen by user)
+* JSFuck (any set of 6 characters can be chosen by user)
