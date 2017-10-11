@@ -35,3 +35,4 @@
 * Whenever http://www.dangermouse.net/esoteric/whenever.html
 * JSFuck (any set of 6 characters can be chosen by user)
 * https://esolangs.org/wiki/Thotpatrol
+* cmd.exe https://askubuntu.com/a/909598/631100
