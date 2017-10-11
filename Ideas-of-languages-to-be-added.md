@@ -37,3 +37,4 @@
 * https://esolangs.org/wiki/Thotpatrol
 * cmd.exe https://askubuntu.com/a/909598/631100
 * なでしこ・ひまわり
+* قلب http://nas.sr/%D9%82%D9%84%D8%A8/ https://github.com/nasser/---
