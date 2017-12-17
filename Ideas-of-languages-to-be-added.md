@@ -48,3 +48,4 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * https://github.com/aaronduino/marble-complete
 * https://github.com/catseye/Thue ?
 * https://github.com/Property404/hdbf ?
+* Vulnerable Brainfuck https://kimiyuki.net/blog/2016/03/21/brainfuck-on-services/#bfi
