@@ -43,3 +43,4 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * قلب http://nas.sr/%D9%82%D9%84%D8%A8/ https://github.com/nasser/---
 * https://github.com/barbuz/Husk
 * Vim Script https://qiita.com/kana1/items/68b21838013bfd65b097
+* https://github.com/Property404/fetlang
