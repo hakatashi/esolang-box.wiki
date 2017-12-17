@@ -36,6 +36,7 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * Pxem https://github.com/wktk/rpxem
 * Whenever http://www.dangermouse.net/esoteric/whenever.html
 * JSFuck (any set of 6 characters can be chosen by user)
+* JSFuck5 (5chars) https://speakerdeck.com/masatokinugawa/shibuya-dot-xss-techtalk-number-10
 * https://esolangs.org/wiki/Thotpatrol
 * cmd.exe https://askubuntu.com/a/909598/631100
 * なでしこ・ひまわり
