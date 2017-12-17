@@ -46,3 +46,5 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * https://github.com/Property404/fetlang
 * https://github.com/aaronduino/asciidots
 * https://github.com/aaronduino/marble-complete
+* https://github.com/catseye/Thue ?
+* https://github.com/Property404/hdbf ?
