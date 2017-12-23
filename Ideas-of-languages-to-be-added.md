@@ -56,3 +56,4 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * Smalltalk
   * http://squeak.org/
   * http://d.hatena.ne.jp/sumim/20060121/p1
+* https://staff.aist.go.jp/y-ichisugi/ja/mj/
