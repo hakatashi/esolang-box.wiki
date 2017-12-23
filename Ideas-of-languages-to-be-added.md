@@ -53,4 +53,6 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * hylang
 * https://github.com/splcurran/Gaia
 * ABC? https://homepages.cwi.nl/~steven/abc/implementations.html
-* Smalltalk http://squeak.org/
+* Smalltalk
+  * http://squeak.org/
+  * http://d.hatena.ne.jp/sumim/20060121/p1
