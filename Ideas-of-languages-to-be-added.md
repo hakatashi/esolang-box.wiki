@@ -64,3 +64,8 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * PHP-11 simulator on simh http://d.hatena.ne.jp/oraccha/20101101/1288582382
 * https://github.com/TehFlaminTaco/Reverse-Programmer-Notation
 * Kotlin
+* http://argxento.hatenadiary.jp/entry/esolang-advcal12-doubleplusungood
+* https://github.com/cammckinnon/Parenthetic
+* http://cocu.hatenablog.com/entry/2012/12/05/000000
+* https://github.com/searls/emoruby ?
+* Lazy-K
