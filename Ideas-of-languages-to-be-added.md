@@ -1,71 +1,71 @@
 https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 
-* x86 assembly
-* Intel 4004 binary https://github.com/CodeAbbey/intel4004-emu
-* STOP https://github.com/colinjeanne/stop-lang
-* htms https://www.npmjs.com/package/htms
-* http://esolangs.org/wiki/Maybe_Later
-* http://esolangs.org/wiki/3D
-* ? http://esolangs.org/wiki/Light_Pattern
-* https://github.com/lvivtotoro/lolo
-* QSet
-  * https://kimiyuki.net/blog/2016/12/01/ctf-esolang-challenges-list/
-  * https://github.com/ctfs/write-ups-2016/tree/master/abctf-2016/ppc/qset1-100
-* CPL (圏論プログラミング言語)
-* https://github.com/stestoltz/Width
-* https://github.com/aaronduino/asciidots
-* Swift
-* Hack
-* Rust
-* EDSAC? https://github.com/nishio/EDSAC-on-browser
-* https://github.com/aaronryank/cubically
-* https://github.com/DylanMeeus/ImageF-ck
-* Sceql http://esolangs.org/wiki/Sceql https://web.archive.org/web/20160416214517/http://esoteric.voxelperfect.net/files/sceql/impl/sceql-0.1.c
-* http://esolangs.org/wiki/Eodermdrome
-* https://github.com/nefo-mi/Typhon
-* Unefunge, Trefunge http://catseye.tc/view/funge-98/doc/funge98.markdown
-* LLVM IR
-* C-- https://www.wikiwand.com/en/C--
-* Standard ML
-* Fish shell
-* es shell https://wryun.github.io/es-shell/
-* https://esolangs.org/wiki/Braincopter
-* WebAssembly
-* WebAssembly AST
-* RubyVM bytecode
-* Pxem https://github.com/wktk/rpxem
-* Whenever http://www.dangermouse.net/esoteric/whenever.html
-* JSFuck (any set of 6 characters can be chosen by user)
-* JSFuck5 (5chars) https://speakerdeck.com/masatokinugawa/shibuya-dot-xss-techtalk-number-10
-* https://esolangs.org/wiki/Thotpatrol
-* cmd.exe https://askubuntu.com/a/909598/631100
-* なでしこ・ひまわり
-* قلب http://nas.sr/%D9%82%D9%84%D8%A8/ https://github.com/nasser/---
-* https://github.com/barbuz/Husk
-* Vim Script https://qiita.com/kana1/items/68b21838013bfd65b097
-* https://github.com/Property404/fetlang
-* https://github.com/aaronduino/asciidots
-* https://github.com/aaronduino/marble-complete
-* https://github.com/catseye/Thue ?
-* https://github.com/Property404/hdbf ?
-* Vulnerable Brainfuck https://kimiyuki.net/blog/2016/03/21/brainfuck-on-services/#bfi
-* Perl 6
-* hylang
-* https://github.com/splcurran/Gaia
-* ABC? https://homepages.cwi.nl/~steven/abc/implementations.html
-* Smalltalk
-  * http://squeak.org/
-  * http://d.hatena.ne.jp/sumim/20060121/p1
-* https://staff.aist.go.jp/y-ichisugi/ja/mj/
-* J言語 https://ja.wikipedia.org/wiki/J_(%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0%E8%A8%80%E8%AA%9E)
-* Dyalog APL
-* https://github.com/m-ender/alice
-* https://esolangs.org/wiki/Funciton
-* PHP-11 simulator on simh http://d.hatena.ne.jp/oraccha/20101101/1288582382
-* https://github.com/TehFlaminTaco/Reverse-Programmer-Notation
-* Kotlin
-* http://argxento.hatenadiary.jp/entry/esolang-advcal12-doubleplusungood
-* https://github.com/cammckinnon/Parenthetic
-* http://cocu.hatenablog.com/entry/2012/12/05/000000
-* https://github.com/searls/emoruby ?
-* Lazy-K
+* [ ] x86 assembly
+* [ ] Intel 4004 binary https://github.com/CodeAbbey/intel4004-emu
+* [ ] STOP https://github.com/colinjeanne/stop-lang
+* [ ] htms https://www.npmjs.com/package/htms
+* [ ] http://esolangs.org/wiki/Maybe_Later
+* [ ] http://esolangs.org/wiki/3D
+* [ ] ? http://esolangs.org/wiki/Light_Pattern
+* [ ] https://github.com/lvivtotoro/lolo
+* [ ] QSet
+  * [ ] https://kimiyuki.net/blog/2016/12/01/ctf-esolang-challenges-list/
+  * [ ] https://github.com/ctfs/write-ups-2016/tree/master/abctf-2016/ppc/qset1-100
+* [ ] CPL (圏論プログラミング言語)
+* [ ] https://github.com/stestoltz/Width
+* [ ] https://github.com/aaronduino/asciidots
+* [ ] Swift
+* [ ] Hack
+* [ ] Rust
+* [ ] EDSAC? https://github.com/nishio/EDSAC-on-browser
+* [ ] https://github.com/aaronryank/cubically
+* [ ] https://github.com/DylanMeeus/ImageF-ck
+* [ ] Sceql http://esolangs.org/wiki/Sceql https://web.archive.org/web/20160416214517/http://esoteric.voxelperfect.net/files/sceql/impl/sceql-0.1.c
+* [ ] http://esolangs.org/wiki/Eodermdrome
+* [ ] https://github.com/nefo-mi/Typhon
+* [ ] Unefunge, Trefunge http://catseye.tc/view/funge-98/doc/funge98.markdown
+* [ ] LLVM IR
+* [ ] C-- https://www.wikiwand.com/en/C--
+* [ ] Standard ML
+* [ ] Fish shell
+* [ ] es shell https://wryun.github.io/es-shell/
+* [ ] https://esolangs.org/wiki/Braincopter
+* [ ] WebAssembly
+* [ ] WebAssembly AST
+* [ ] RubyVM bytecode
+* [ ] Pxem https://github.com/wktk/rpxem
+* [ ] Whenever http://www.dangermouse.net/esoteric/whenever.html
+* [ ] JSFuck (any set of 6 characters can be chosen by user)
+* [ ] JSFuck5 (5chars) https://speakerdeck.com/masatokinugawa/shibuya-dot-xss-techtalk-number-10
+* [ ] https://esolangs.org/wiki/Thotpatrol
+* [ ] cmd.exe https://askubuntu.com/a/909598/631100
+* [ ] なでしこ・ひまわり
+* [ ] قلب http://nas.sr/%D9%82%D9%84%D8%A8/ https://github.com/nasser/---
+* [ ] https://github.com/barbuz/Husk
+* [ ] Vim Script https://qiita.com/kana1/items/68b21838013bfd65b097
+* [ ] https://github.com/Property404/fetlang
+* [ ] https://github.com/aaronduino/asciidots
+* [ ] https://github.com/aaronduino/marble-complete
+* [ ] https://github.com/catseye/Thue ?
+* [ ] https://github.com/Property404/hdbf ?
+* [ ] Vulnerable Brainfuck https://kimiyuki.net/blog/2016/03/21/brainfuck-on-services/#bfi
+* [ ] Perl 6
+* [ ] hylang
+* [ ] https://github.com/splcurran/Gaia
+* [ ] ABC? https://homepages.cwi.nl/~steven/abc/implementations.html
+* [ ] Smalltalk
+  * [ ] http://squeak.org/
+  * [ ] http://d.hatena.ne.jp/sumim/20060121/p1
+* [ ] https://staff.aist.go.jp/y-ichisugi/ja/mj/
+* [ ] J言語 https://ja.wikipedia.org/wiki/J_(%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0%E8%A8%80%E8%AA%9E)
+* [ ] Dyalog APL
+* [ ] https://github.com/m-ender/alice
+* [ ] https://esolangs.org/wiki/Funciton
+* [ ] PHP-11 simulator on simh http://d.hatena.ne.jp/oraccha/20101101/1288582382
+* [ ] https://github.com/TehFlaminTaco/Reverse-Programmer-Notation
+* [ ] Kotlin
+* [ ] http://argxento.hatenadiary.jp/entry/esolang-advcal12-doubleplusungood
+* [ ] https://github.com/cammckinnon/Parenthetic
+* [ ] http://cocu.hatenablog.com/entry/2012/12/05/000000
+* [ ] https://github.com/searls/emoruby ?
+* [ ] Lazy-K
