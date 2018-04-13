@@ -1,7 +1,7 @@
 https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 
-* [ ] x86 assembly
-* [ ] Intel 4004 binary https://github.com/CodeAbbey/intel4004-emu
+* [x] x86 assembly
+* [x] Intel 4004 binary https://github.com/CodeAbbey/intel4004-emu
 * [ ] STOP https://github.com/colinjeanne/stop-lang
 * [ ] htms https://www.npmjs.com/package/htms
 * [ ] http://esolangs.org/wiki/Maybe_Later
