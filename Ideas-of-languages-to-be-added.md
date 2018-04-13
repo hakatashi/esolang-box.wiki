@@ -2,12 +2,12 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 
 * [x] x86 assembly
 * [x] Intel 4004 binary https://github.com/CodeAbbey/intel4004-emu
-* [ ] STOP https://github.com/colinjeanne/stop-lang
-* [ ] htms https://www.npmjs.com/package/htms
-* [ ] http://esolangs.org/wiki/Maybe_Later
-* [ ] http://esolangs.org/wiki/3D
+* [x] STOP https://github.com/colinjeanne/stop-lang
+* [x] htms https://www.npmjs.com/package/htms
+* [x] http://esolangs.org/wiki/Maybe_Later
+* [x] http://esolangs.org/wiki/3D
 * [ ] ? http://esolangs.org/wiki/Light_Pattern
-* [ ] https://github.com/lvivtotoro/lolo
+* ~https://github.com/lvivtotoro/lolo~ (This cannot read stdin)
 * [ ] QSet
   * [ ] https://kimiyuki.net/blog/2016/12/01/ctf-esolang-challenges-list/
   * [ ] https://github.com/ctfs/write-ups-2016/tree/master/abctf-2016/ppc/qset1-100
