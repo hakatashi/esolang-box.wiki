@@ -11,11 +11,11 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * ~QSet~ (cannot execute anything when input is empty)
   * https://kimiyuki.net/blog/2016/12/01/ctf-esolang-challenges-list/
   * https://github.com/ctfs/write-ups-2016/tree/master/abctf-2016/ppc/qset1-100
-* [ ] CPL (圏論プログラミング言語)
-* [ ] https://github.com/stestoltz/Width
-* [ ] https://github.com/aaronduino/asciidots
-* [ ] Swift
-* [ ] Hack
+* [ ] CPL (圏論プログラミング言語) (Haskell dependency is so heavy)
+* [x] https://github.com/stestoltz/Width
+* [x] https://github.com/aaronduino/asciidots
+* [ ] Swift (No prebuilt binary and building is hard)
+* [ ] Hack (No prebuilt binary and building is hard)
 * [ ] Rust
 * [ ] EDSAC? https://github.com/nishio/EDSAC-on-browser
 * [ ] https://github.com/aaronryank/cubically
