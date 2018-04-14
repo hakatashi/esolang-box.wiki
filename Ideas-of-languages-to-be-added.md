@@ -14,14 +14,14 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] CPL (圏論プログラミング言語) (Haskell dependency is so heavy)
 * [x] https://github.com/stestoltz/Width
 * [x] https://github.com/aaronduino/asciidots
-* [ ] Swift (No prebuilt binary and building is hard)
-* [ ] Hack (No prebuilt binary and building is hard)
-* [ ] Rust
+* [x] Swift
+* [x] Hack
+* [x] Rust
 * [ ] EDSAC? https://github.com/nishio/EDSAC-on-browser
-* [ ] https://github.com/aaronryank/cubically
+* [x] https://github.com/aaronryank/cubically
 * [ ] https://github.com/DylanMeeus/ImageF-ck
-* [ ] Sceql http://esolangs.org/wiki/Sceql https://web.archive.org/web/20160416214517/http://esoteric.voxelperfect.net/files/sceql/impl/sceql-0.1.c
-* [ ] http://esolangs.org/wiki/Eodermdrome
+* [x] Sceql http://esolangs.org/wiki/Sceql https://web.archive.org/web/20160416214517/http://esoteric.voxelperfect.net/files/sceql/impl/sceql-0.1.c
+* ~http://esolangs.org/wiki/Eodermdrome~ (Haskell dependency is so heavy)
 * [ ] https://github.com/nefo-mi/Typhon
 * [ ] Unefunge, Trefunge http://catseye.tc/view/funge-98/doc/funge98.markdown
 * [ ] LLVM IR
@@ -39,7 +39,8 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] JSFuck5 (5chars) https://speakerdeck.com/masatokinugawa/shibuya-dot-xss-techtalk-number-10
 * [ ] https://esolangs.org/wiki/Thotpatrol
 * [ ] cmd.exe https://askubuntu.com/a/909598/631100
-* [ ] なでしこ・ひまわり
+* [x] なでしこ
+* ~ひまわり~ (windows only)
 * [ ] قلب http://nas.sr/%D9%82%D9%84%D8%A8/ https://github.com/nasser/---
 * [ ] https://github.com/barbuz/Husk
 * [ ] Vim Script https://qiita.com/kana1/items/68b21838013bfd65b097
