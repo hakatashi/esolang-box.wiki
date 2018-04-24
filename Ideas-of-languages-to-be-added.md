@@ -65,7 +65,7 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] https://github.com/TehFlaminTaco/Reverse-Programmer-Notation
 * [x] Kotlin
 * [x] http://argxento.hatenadiary.jp/entry/esolang-advcal12-doubleplusungood
-* [ ] https://github.com/cammckinnon/Parenthetic
+* ~https://github.com/cammckinnon/Parenthetic~ (No Input)
 * [ ] http://cocu.hatenablog.com/entry/2012/12/05/000000
 * [ ] https://github.com/searls/emoruby ?
 * [x] Lazy-K
