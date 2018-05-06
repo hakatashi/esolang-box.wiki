@@ -24,8 +24,8 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * ~http://esolangs.org/wiki/Eodermdrome~ (Haskell dependency is so heavy)
 * [x] https://github.com/nefo-mi/Typhon
 * [ ] Unefunge, Trefunge http://catseye.tc/view/funge-98/doc/funge98.markdown
-* [ ] LLVM IR
-* [ ] C-- https://www.wikiwand.com/en/C--
+* [x] LLVM IR
+* ~~C-- https://www.wikiwand.com/en/C--~~
 * [ ] Standard ML
 * [ ] Fish shell
 * [ ] es shell https://wryun.github.io/es-shell/
@@ -33,7 +33,7 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [x] WebAssembly Text Format
 * ~RubyVM bytecode~ Machine specific and not interesting
 * [ ] Pxem https://github.com/wktk/rpxem
-* [ ] Whenever http://www.dangermouse.net/esoteric/whenever.html
+* [x] Whenever http://www.dangermouse.net/esoteric/whenever.html
 * [ ] JSFuck (any set of 6 characters can be chosen by user)
 * [ ] JSFuck5 (5chars) https://speakerdeck.com/masatokinugawa/shibuya-dot-xss-techtalk-number-10
 * [ ] https://esolangs.org/wiki/Thotpatrol
@@ -62,10 +62,11 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [x] https://github.com/m-ender/alice
 * [x] https://esolangs.org/wiki/Funciton
 * [ ] PDP-11 simulator on simh http://d.hatena.ne.jp/oraccha/20101101/1288582382
-* [ ] https://github.com/TehFlaminTaco/Reverse-Programmer-Notation
+* [x] https://github.com/TehFlaminTaco/Reverse-Programmer-Notation
 * [x] Kotlin
 * [x] http://argxento.hatenadiary.jp/entry/esolang-advcal12-doubleplusungood
 * ~https://github.com/cammckinnon/Parenthetic~ (No Input)
 * [ ] http://cocu.hatenablog.com/entry/2012/12/05/000000
 * [ ] https://github.com/searls/emoruby ?
 * [x] Lazy-K
+* [ ] Maxima
