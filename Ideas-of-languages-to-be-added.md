@@ -75,3 +75,4 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] http://sjishan.github.io/chascript/
 * [ ] http://rdr.utopiat.net/files/mono.html
 * [ ] https://github.com/dzintars-valoda/dzintars
+* [ ] https://metacpan.org/pod/Lingua::tlhInganHol::yIghun
