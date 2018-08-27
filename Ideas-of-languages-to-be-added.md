@@ -74,3 +74,4 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] https://github.com/Ezhil-Language-Foundation/Ezhil-Lang
 * [ ] http://sjishan.github.io/chascript/
 * [ ] http://rdr.utopiat.net/files/mono.html
+* [ ] https://github.com/dzintars-valoda/dzintars
