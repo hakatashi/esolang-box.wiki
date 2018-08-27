@@ -70,3 +70,4 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] https://github.com/searls/emoruby ?
 * [x] Lazy-K
 * [ ] Maxima
+* [ ] https://github.com/audreyt/lingua-sinica-perlyuyan
