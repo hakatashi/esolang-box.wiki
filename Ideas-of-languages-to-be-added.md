@@ -71,3 +71,4 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [x] Lazy-K
 * [ ] Maxima
 * [ ] https://github.com/audreyt/lingua-sinica-perlyuyan
+* [ ] https://github.com/Ezhil-Language-Foundation/Ezhil-Lang
