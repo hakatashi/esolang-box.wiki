@@ -78,3 +78,4 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] https://metacpan.org/pod/Lingua::tlhInganHol::yIghun
 * [ ] https://sdleffler.github.io/RustTypeSystemTuringComplete/
 * [ ] https://github.com/Microsoft/TypeScript/issues/14833
+* [ ] C-Ruby polyglot
