@@ -89,3 +89,4 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] https://github.com/christianrondeau/autovim
 * [ ] https://github.com/tkellehe/noodel
 * [ ] https://www.muppetlabs.com/~breadbox/intercal-man/s06.html
+* [ ] Fortran 2018
