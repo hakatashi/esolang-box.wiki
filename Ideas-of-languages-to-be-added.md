@@ -27,7 +27,7 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [x] LLVM IR
 * ~~C-- https://www.wikiwand.com/en/C--~~
 * [ ] Standard ML
-* [ ] Fish shell
+* [x] Fish shell
 * [ ] es shell https://wryun.github.io/es-shell/
 * [ ] https://esolangs.org/wiki/Braincopter
 * [x] WebAssembly Text Format
