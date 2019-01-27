@@ -93,3 +93,5 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] https://qiita.com/hogefuga/items/84c6698145b0eeccd02c
 * [ ] https://github.com/ImFeelingDucky/momzucchinijs
 * [ ] COBOL
+* [ ] https://esolangs.org/wiki/%E1%9A%B1%E1%9A%A2%E1%9A%BE%E1%9B%85%E1%9B%A6
+* [ ] https://esolangs.org/wiki/Laser
