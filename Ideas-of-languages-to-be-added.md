@@ -91,3 +91,5 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] https://www.muppetlabs.com/~breadbox/intercal-man/s06.html
 * [ ] Fortran 2018 `gfortran -std=f2018`
 * [ ] https://qiita.com/hogefuga/items/84c6698145b0eeccd02c
+* [ ] https://github.com/ImFeelingDucky/momzucchinijs
+* [ ] COBOL
