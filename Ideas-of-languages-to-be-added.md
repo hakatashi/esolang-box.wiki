@@ -99,3 +99,4 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] ReasonML
 * [ ] https://ballerina.io/
 * [ ] http://ring-lang.sourceforge.net/
+* [ ] https://vlang.io/
