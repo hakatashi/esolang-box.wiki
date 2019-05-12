@@ -96,3 +96,6 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] https://esolangs.org/wiki/%E1%9A%B1%E1%9A%A2%E1%9A%BE%E1%9B%85%E1%9B%A6
 * [ ] https://esolangs.org/wiki/Laser
 * [ ] https://esolangs.org/wiki/Drive-In_Window
+* [ ] ReasonML
+* [ ] https://ballerina.io/
+* [ ] http://ring-lang.sourceforge.net/
