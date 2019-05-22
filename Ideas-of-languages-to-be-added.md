@@ -72,6 +72,7 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] Maxima
 * [ ] https://github.com/audreyt/lingua-sinica-perlyuyan
 * [ ] https://github.com/Ezhil-Language-Foundation/Ezhil-Lang
+  * https://qiita.com/leafia78/items/596e9cc975baf9f38b8f
 * [ ] http://sjishan.github.io/chascript/
 * [ ] http://rdr.utopiat.net/files/mono.html
 * [ ] https://github.com/dzintars-valoda/dzintars
