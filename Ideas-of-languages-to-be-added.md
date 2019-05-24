@@ -71,26 +71,26 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [x] Lazy-K
 * [ ] Maxima
 * [ ] https://github.com/audreyt/lingua-sinica-perlyuyan
-* [ ] https://github.com/Ezhil-Language-Foundation/Ezhil-Lang
+* [x] https://github.com/Ezhil-Language-Foundation/Ezhil-Lang
   * https://qiita.com/leafia78/items/596e9cc975baf9f38b8f
-* [ ] http://sjishan.github.io/chascript/
-* [ ] http://rdr.utopiat.net/files/mono.html
-* [ ] https://github.com/dzintars-valoda/dzintars
+* ~http://sjishan.github.io/chascript/~ (Source code is obfuscated (Huh?))
+* [x] http://rdr.utopiat.net/files/mono.html
+* ~https://github.com/dzintars-valoda/dzintars~ (Simple Ruby dialect without input method)
 * [ ] https://metacpan.org/pod/Lingua::tlhInganHol::yIghun
 * [ ] https://sdleffler.github.io/RustTypeSystemTuringComplete/
 * [ ] https://github.com/Microsoft/TypeScript/issues/14833
 * [ ] C-Ruby polyglot
 * [ ] https://www.dosbox.com/
-* [ ] perl6
+* [x] perl6
 * [ ] lisp
-* [ ] sed
-* [ ] awk
-* [ ] XSLT
+* [x] sed
+* [x] awk
+* [x] XSLT
 * [ ] https://github.com/dzaima/Canvas
 * [ ] https://github.com/christianrondeau/autovim
 * [ ] https://github.com/tkellehe/noodel
 * [ ] https://www.muppetlabs.com/~breadbox/intercal-man/s06.html
-* [ ] Fortran 2018 `gfortran -std=f2018`
+* [x] Fortran 2018 `gfortran -std=f2018`
 * [ ] https://qiita.com/hogefuga/items/84c6698145b0eeccd02c
 * [ ] https://github.com/ImFeelingDucky/momzucchinijs
 * [ ] COBOL
@@ -98,7 +98,7 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] https://esolangs.org/wiki/Laser
 * [ ] https://esolangs.org/wiki/Drive-In_Window
 * [ ] ReasonML
-* [ ] https://ballerina.io/
-* [ ] http://ring-lang.sourceforge.net/
+* [x] https://ballerina.io/
+* [x] http://ring-lang.sourceforge.net/
 * [ ] https://vlang.io/
 * [ ] WASI
