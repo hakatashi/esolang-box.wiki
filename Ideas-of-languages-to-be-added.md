@@ -102,3 +102,6 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [x] http://ring-lang.sourceforge.net/
 * [ ] https://vlang.io/
 * [ ] WASI
+* [ ] Troff
+* [ ] m4
+* [ ] TeX
