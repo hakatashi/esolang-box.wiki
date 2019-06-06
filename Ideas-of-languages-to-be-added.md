@@ -66,10 +66,10 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [x] Kotlin
 * [x] http://argxento.hatenadiary.jp/entry/esolang-advcal12-doubleplusungood
 * ~https://github.com/cammckinnon/Parenthetic~ (No Input)
-* [ ] http://cocu.hatenablog.com/entry/2012/12/05/000000
-* [ ] https://github.com/searls/emoruby ?
+* ~http://cocu.hatenablog.com/entry/2012/12/05/000000~ (No input)
+* ~https://github.com/searls/emoruby~ (Trivial equivalent of ruby)
 * [x] Lazy-K
-* [ ] Maxima
+* ~Maxima~ (Cannot define input)
 * [ ] https://github.com/audreyt/lingua-sinica-perlyuyan
 * [x] https://github.com/Ezhil-Language-Foundation/Ezhil-Lang
   * https://qiita.com/leafia78/items/596e9cc975baf9f38b8f
@@ -82,19 +82,19 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] C-Ruby polyglot
 * [ ] https://www.dosbox.com/
 * [x] perl6
-* [ ] lisp
+* [x] common lisp
 * [x] sed
 * [x] awk
 * [x] XSLT
 * [ ] https://github.com/dzaima/Canvas
-* [ ] https://github.com/christianrondeau/autovim
-* [ ] https://github.com/tkellehe/noodel
+* [x] https://github.com/christianrondeau/autovim
+* ~https://github.com/tkellehe/noodel~ (Cannot execute in Node.js, and input specification is not clear)
 * [ ] https://www.muppetlabs.com/~breadbox/intercal-man/s06.html
 * [x] Fortran 2018 `gfortran -std=f2018`
-* [ ] https://qiita.com/hogefuga/items/84c6698145b0eeccd02c
-* [ ] https://github.com/ImFeelingDucky/momzucchinijs
-* [ ] COBOL
-* [ ] https://esolangs.org/wiki/%E1%9A%B1%E1%9A%A2%E1%9A%BE%E1%9B%85%E1%9B%A6
+* [x] https://qiita.com/hogefuga/items/84c6698145b0eeccd02c
+* ~https://github.com/ImFeelingDucky/momzucchinijs~ (No input)
+* [x] COBOL
+* ~https://esolangs.org/wiki/%E1%9A%B1%E1%9A%A2%E1%9A%BE%E1%9B%85%E1%9B%A6~ (Cannot print ascii characters)
 * [ ] https://esolangs.org/wiki/Laser
 * [ ] https://esolangs.org/wiki/Drive-In_Window
 * [ ] ReasonML
@@ -103,5 +103,5 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] https://vlang.io/
 * [ ] WASI
 * [ ] Troff
-* [ ] m4
+* [x] m4
 * [ ] TeX
