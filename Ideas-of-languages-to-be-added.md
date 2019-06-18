@@ -106,3 +106,4 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [x] m4
 * [ ] TeX
 * [ ] https://github.com/timvisher/vimgolf.el
+* [ ] https://github.com/hassandraga/alif
