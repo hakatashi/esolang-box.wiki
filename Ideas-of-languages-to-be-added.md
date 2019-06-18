@@ -32,7 +32,7 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] https://esolangs.org/wiki/Braincopter
 * [x] WebAssembly Text Format
 * ~RubyVM bytecode~ Machine specific and not interesting
-* [ ] Pxem https://github.com/wktk/rpxem
+* [x] Pxem https://github.com/wktk/rpxem
 * [x] Whenever http://www.dangermouse.net/esoteric/whenever.html
 * [ ] JSFuck (any set of 6 characters can be chosen by user)
 * [ ] JSFuck5 (5chars) https://speakerdeck.com/masatokinugawa/shibuya-dot-xss-techtalk-number-10
@@ -41,9 +41,9 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [x] なでしこ
 * ~ひまわり~ (windows only)
 * [x] قلب http://nas.sr/%D9%82%D9%84%D8%A8/ https://github.com/nasser/---
-* [ ] https://github.com/barbuz/Husk
+* [x] https://github.com/barbuz/Husk
 * [ ] Vim Script https://qiita.com/kana1/items/68b21838013bfd65b097
-* [ ] https://github.com/Property404/fetlang
+* [x] https://github.com/Property404/fetlang
 * [x] https://github.com/aaronduino/asciidots
 * [ ] https://github.com/aaronduino/marble-complete
 * [ ] https://github.com/catseye/Thue ?
@@ -51,8 +51,8 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [x] Vulnerable Brainfuck https://kimiyuki.net/blog/2016/03/21/brainfuck-on-services/#bfi
 * [x] Perl 6
 * [ ] hylang
-* [ ] https://github.com/splcurran/Gaia
-* [ ] ABC? https://homepages.cwi.nl/~steven/abc/implementations.html
+* [x] https://github.com/splcurran/Gaia
+* [x] ABC? https://homepages.cwi.nl/~steven/abc/implementations.html
 * [ ] Smalltalk
   * [ ] http://squeak.org/
   * [ ] http://d.hatena.ne.jp/sumim/20060121/p1
@@ -86,7 +86,7 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [x] sed
 * [x] awk
 * [x] XSLT
-* [ ] https://github.com/dzaima/Canvas
+* [x] https://github.com/dzaima/Canvas
 * [x] https://github.com/christianrondeau/autovim
 * ~https://github.com/tkellehe/noodel~ (Cannot execute in Node.js, and input specification is not clear)
 * [ ] https://www.muppetlabs.com/~breadbox/intercal-man/s06.html
@@ -108,3 +108,5 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] https://github.com/timvisher/vimgolf.el
 * [ ] https://github.com/hassandraga/alif
 * [ ] https://github.com/phase/o
+* [ ] D
+* [ ] Go
