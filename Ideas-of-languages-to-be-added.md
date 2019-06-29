@@ -115,3 +115,4 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] https://nekovm.org/
 * [ ] Obj-C
 * [ ] ATS
+* [ ] https://www-ps.informatik.uni-kiel.de/currywiki/
