@@ -121,3 +121,5 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] R
 * [ ] Vala, Genie
 * [ ] くいなちゃん言語
+* [ ] zsh
+* [ ] scala
