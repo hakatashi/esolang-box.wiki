@@ -117,3 +117,7 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] ATS
 * [ ] https://www-ps.informatik.uni-kiel.de/currywiki/
 * [ ] https://github.com/lv100tomato/BubbleSortLanguage
+* [ ] wolframscript
+* [ ] R
+* [ ] Vala, Genie
+* [ ] くいなちゃん言語
