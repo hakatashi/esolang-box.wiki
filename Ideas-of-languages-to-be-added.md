@@ -104,11 +104,11 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] WASI
 * [ ] Troff
 * [x] m4
-* [ ] TeX
+* [x] TeX
 * [ ] https://github.com/timvisher/vimgolf.el
 * [ ] https://github.com/hassandraga/alif
 * [ ] https://github.com/phase/o
-* [ ] D
+* [x] D
 * [ ] Go
 * [ ] http://www.yabasic.de/
 * [ ] http://dhmunro.github.io/yorick-doc/
