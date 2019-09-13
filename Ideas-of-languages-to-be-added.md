@@ -126,3 +126,6 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] Scratch https://github.com/yos1up/scratch2cpp
 * [ ] P++ https://wiki.php.net/pplusplus/faq
 * [ ] https://github.com/edwinb/Idris2
+* [ ] Nim
+* [ ] Julia
+* [ ] Clojure
