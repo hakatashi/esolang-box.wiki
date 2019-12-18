@@ -131,3 +131,4 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] Clojure
 * [x] https://www.egison.org
 * [ ] https://zen-lang.org/ja-JP/
+* [ ] https://github.com/LingDong-/wenyan-lang
