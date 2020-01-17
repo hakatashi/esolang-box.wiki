@@ -124,7 +124,7 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] zsh
 * [ ] scala
 * [ ] Scratch https://github.com/yos1up/scratch2cpp
-* [ ] P++ https://wiki.php.net/pplusplus/faq
+* ~P++ https://wiki.php.net/pplusplus/faq~ (P++ was abandoned for (at least) the short-term plan)
 * [ ] https://github.com/edwinb/Idris2
 * [ ] Nim
 * [ ] Julia
@@ -133,3 +133,4 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] https://zen-lang.org/ja-JP/
 * [ ] https://github.com/LingDong-/wenyan-lang
 * [ ] Blawn
+* [ ] https://github.com/michaelmacinnis/oh
