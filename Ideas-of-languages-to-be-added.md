@@ -134,3 +134,4 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] https://github.com/LingDong-/wenyan-lang
 * [ ] Blawn
 * [ ] https://github.com/michaelmacinnis/oh
+* [ ] https://github.com/microsoft/verona
