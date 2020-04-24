@@ -117,7 +117,7 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] ATS
 * [ ] https://www-ps.informatik.uni-kiel.de/currywiki/
 * [x] https://github.com/lv100tomato/BubbleSortLanguage
-* [ ] wolframscript
+* ~wolframscript~ (Cannot download without login)
 * [ ] R
 * [ ] Vala, Genie
 * [ ] くいなちゃん言語
@@ -130,9 +130,9 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] Julia
 * [ ] Clojure
 * [x] https://www.egison.org
-* [ ] https://zen-lang.org/ja-JP/
-* [ ] https://github.com/LingDong-/wenyan-lang
+* [x] https://zen-lang.org/ja-JP/
+* [x] https://github.com/LingDong-/wenyan-lang
 * [ ] Blawn
-* [ ] https://github.com/michaelmacinnis/oh
+* [x] https://github.com/michaelmacinnis/oh
 * [ ] https://github.com/microsoft/verona
 * [ ] https://github.com/ShinySaana/baba-is-you-lang
