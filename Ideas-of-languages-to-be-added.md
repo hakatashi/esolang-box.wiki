@@ -97,19 +97,19 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * ~https://esolangs.org/wiki/%E1%9A%B1%E1%9A%A2%E1%9A%BE%E1%9B%85%E1%9B%A6~ (Cannot print ascii characters)
 * [ ] https://esolangs.org/wiki/Laser
 * [ ] https://esolangs.org/wiki/Drive-In_Window
-* [ ] ReasonML
+* [x] ReasonML
 * [x] https://ballerina.io/
 * [x] http://ring-lang.sourceforge.net/
-* [ ] https://vlang.io/
+* [x] https://vlang.io/
 * [ ] WASI
 * [ ] Troff
 * [x] m4
 * [x] TeX
 * [ ] https://github.com/timvisher/vimgolf.el
 * [ ] https://github.com/hassandraga/alif
-* [ ] https://github.com/phase/o
+* [x] https://github.com/phase/o
 * [x] D
-* [ ] Go
+* [x] Go
 * [ ] http://www.yabasic.de/
 * [ ] http://dhmunro.github.io/yorick-doc/
 * [ ] https://nekovm.org/
@@ -121,7 +121,7 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] R
 * [ ] Vala, Genie
 * [ ] くいなちゃん言語
-* [ ] zsh
+* [x] zsh
 * [ ] scala
 * [ ] Scratch https://github.com/yos1up/scratch2cpp
 * ~P++ https://wiki.php.net/pplusplus/faq~ (P++ was abandoned for (at least) the short-term plan)
