@@ -136,3 +136,4 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [x] https://github.com/michaelmacinnis/oh
 * [ ] https://github.com/microsoft/verona
 * [ ] https://github.com/ShinySaana/baba-is-you-lang
+* [ ] Self
