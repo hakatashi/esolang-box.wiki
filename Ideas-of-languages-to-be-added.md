@@ -139,3 +139,4 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] Self
 * [ ] https://github.com/microsoft/power-fx
 * [ ] https://ziglang.org/
+* [ ] 易语言 https://en.wikipedia.org/wiki/Easy_Programming_Language
