@@ -4,11 +4,11 @@ There are categories of languages.
 - `><>`
 - 
 
-## Categories by designer
-# Made by TSGer
+# Categories by designer
+## Made by TSGer
 - Bots
 - golfish
 - iwashi
 - moo
 
-# Made by KMCer
+## Made by KMCer
