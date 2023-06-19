@@ -7,9 +7,6 @@ There are categories of languages.
 
 ## Categories by designer
 ### Made by TSGer
-- Bots
-- golfish
-- iwashi
-- moo
+Unicue, moo, (?i:standback), multi-reader, ExchangeIF, CodeMania, copos, golfish, Bots, Floating, reversed-c, Hanoi_Stack, Iwashi, PicFunge
 
 ### Made by KMCer
