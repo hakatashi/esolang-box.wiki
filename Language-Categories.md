@@ -1,14 +1,15 @@
 There are categories of languages.
 
-## Two-dimensional language
+## Categories by characteristics
+### Two-dimensional language
 - `><>`
 - 
 
-# Categories by designer
-## Made by TSGer
+## Categories by designer
+### Made by TSGer
 - Bots
 - golfish
 - iwashi
 - moo
 
-## Made by KMCer
+### Made by KMCer
