@@ -1,6 +1,7 @@
 There are categories of languages.
 
 ## Categories by characteristics
+### Functional esoteric languages
 ### Two-dimensional languages
 - `><>`
 - 
@@ -10,6 +11,7 @@ There are categories of languages.
 - gs2
 - golfish
 - Husk
+### Stack-Based
 
 ## Categories by designer
 ### Made by TSGer
