@@ -1,7 +1,4 @@
-## Buggy
-*   brainfuck(esotope)
-
-## Currently Not Suitable for Codegolf Battles
+## Blacklisted languages
 *   ArnorldC
 *   CodeMania (whitespace is automatically trimmed from input)
 *   Doubleplusungood (whitespace is automatically trimmed from input)
@@ -20,5 +17,10 @@
 *   TrumpScript
 *   Velato
 *   ZOMBIE
+
+## Buggy
+*   brainfuck(esotope)
+
+## Currently Not Suitable for Codegolf Battles
 ### Able to execute programs by other languages
-*   文言(wenyan)
+*   文言(wenyan) (JavaScript is executable)
