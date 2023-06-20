@@ -1,4 +1,4 @@
-# All boxes
+# All languages
 
 # All practical languages
 
