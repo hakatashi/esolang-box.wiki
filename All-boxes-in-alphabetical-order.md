@@ -257,8 +257,3 @@
 * [なでしこ3](https://nadesi.com/doc3/): [`esolang/nadesiko`](https://hub.docker.com/r/esolang/nadesiko/)
 * [プロデル](https://rdr.utopiat.net/): [`esolang/produire`](https://hub.docker.com/r/esolang/produire/)
 * [文言](https://wy-lang.org/): [`esolang/wenyan`](https://hub.docker.com/r/esolang/wenyan/)
-
-
-# All practical languages
-
-# All esoteric languages
