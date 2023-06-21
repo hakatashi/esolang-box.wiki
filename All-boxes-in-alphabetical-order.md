@@ -201,7 +201,7 @@
 * [Unicue](https://github.com/hakatashi/unicue-lang): [`esolang/unicue`](https://hub.docker.com/r/esolang/unicue/)
 * [Unlambda](http://www.madore.org/~david/programs/unlambda/): [`esolang/unlambda`](https://hub.docker.com/r/esolang/unlambda/)
 * [Unreadable](https://esolangs.org/wiki/Unreadable): [`esolang/unreadable`](https://hub.docker.com/r/esolang/unreadable/)
-## V~Z, Numbers, Symbols, Not Alphabets
+## V~Z, Numbers, Symbols, Non-Alphabets
 * [V](https://vlang.io/): [`esolang/vlang`](https://hub.docker.com/r/esolang/vlang/)
 * [V (Vim)](https://github.com/DJMcMayhem/V): [`esolang/v-vim`](https://hub.docker.com/r/esolang/v-vim/)
 * [Velato](https://github.com/rottytooth/Velato): [`esolang/velato`](https://hub.docker.com/r/esolang/velato/)
