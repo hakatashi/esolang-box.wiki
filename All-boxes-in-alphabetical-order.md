@@ -1,6 +1,6 @@
 # All languages
 
-## A~H
+## A
 * [ABC](https://en.wikipedia.org/wiki/ABC_(programming_language)): [`esolang/abc`](https://hub.docker.com/r/esolang/abc/)
 * [Ada (GNU GNAT)](https://learn.adacore.com/): [`esolang/ada`](https://hub.docker.com/r/esolang/ada/)
 * [ADJUST](https://esolangs.org/wiki/ADJUST): [`esolang/adjust`](https://hub.docker.com/r/esolang/adjust/)
@@ -17,6 +17,7 @@
 * [Autovim](https://github.com/christianrondeau/autovim): [`esolang/autovim`](https://hub.docker.com/r/esolang/autovim/)
 * [awk (GNU awk)](http://www.gnu.org/software/gawk/): [`esolang/awk`](https://hub.docker.com/r/esolang/awk/)
 * [Axo](https://esolangs.org/wiki/Axo): [`esolang/axo`](https://hub.docker.com/r/esolang/axo/)
+## B
 * [Backhand](https://github.com/GuyJoKing/Backhand): [`esolang/backhand`](https://hub.docker.com/r/esolang/backhand/)
 * [Ballerina](https://ballerina.io/): [`esolang/ballerina`](https://hub.docker.com/r/esolang/ballerina/)
 * [Bash (busybox)](https://busybox.net/): [`esolang/bash-busybox`](https://hub.docker.com/r/esolang/bash-busybox/)
@@ -34,6 +35,7 @@
 * [Brainfuck (esotope)](https://github.com/lifthrasiir/esotope-bfc): [`esolang/brainfuck-esotope`](https://hub.docker.com/r/esolang/brainfuck-esotope/)
 * [braintwist](https://github.com/nakario/braintwist): [`esolang/braintwist`](https://hub.docker.com/r/esolang/braintwist/)
 * [BubbleSortLanguage](https://github.com/lv100tomato/BubbleSortLanguage): [`esolang/bubble-sort`](https://hub.docker.com/r/esolang/bubble-sort/)
+## C
 * [C (GCC)](https://gcc.gnu.org/): [`esolang/c-gcc`](https://hub.docker.com/r/esolang/c-gcc/)
 * [C# (.NET Core)](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/): [`esolang/csharp-dotnet`](https://hub.docker.com/r/esolang/csharp-dotnet/)
 * [C# (Mono)](http://www.mono-project.com/): [`esolang/csharp`](https://hub.docker.com/r/esolang/csharp/)
@@ -57,10 +59,12 @@
 * [Cubix](https://github.com/ETHproductions/cubix): [`esolang/cubix`](https://hub.docker.com/r/esolang/cubix/)
 * [Cy](https://github.com/cyoce/Cy): [`esolang/cy`](https://hub.docker.com/r/esolang/cy/)
 * [Cyclic Brainfuck](https://github.com/hiromi-mi/cyclicbrainfuck): [`esolang/cyclicbrainfuck`](https://hub.docker.com/r/esolang/cyclicbrainfuck/)
+## D
 * [D (DMD)](https://dlang.org/): [`esolang/d-dmd`](https://hub.docker.com/r/esolang/d-dmd/)
 * [D (GDC)](https://dlang.org/): [`esolang/d-gdc`](https://hub.docker.com/r/esolang/d-gdc/)
 * [Dis](https://esolangs.org/wiki/Dis): [`esolang/dis`](https://hub.docker.com/r/esolang/dis/)
 * [Doubleplusungood](http://argxento.hatenadiary.jp/entry/esolang-advcal12-doubleplusungood): [`esolang/doubleplusungood`](https://hub.docker.com/r/esolang/doubleplusungood/)
+## E
 * [Egison](https://www.egison.org/): [`esolang/egison`](https://hub.docker.com/r/esolang/egison/)
 * [Element](https://esolangs.org/wiki/Element): [`esolang/element`](https://hub.docker.com/r/esolang/element/)
 * [Elixir](https://elixir-lang.org/): [`esolang/elixir`](https://hub.docker.com/r/esolang/elixir/)
@@ -71,6 +75,7 @@
 * [Erlang](http://erlang.org/): [`esolang/erlang`](https://hub.docker.com/r/esolang/erlang/)
 * [Evil](https://esolangs.org/wiki/Evil): [`esolang/evil`](https://hub.docker.com/r/esolang/evil/)
 * [ExchangeIF](https://github.com/HyogaGlacier/ExchangeIF): [`esolang/exchangeif`](https://hub.docker.com/r/esolang/exchangeif/)
+## F
 * [F# (.NET Core)](https://fsharp.org/): [`esolang/fsharp-dotnet`](https://hub.docker.com/r/esolang/fsharp-dotnet/)
 * [FerNANDo](https://esolangs.org/wiki/FerNANDo): [`esolang/fernando`](https://hub.docker.com/r/esolang/fernando/)
 * [Fetlang](https://github.com/fetlang/fetlang): [`esolang/fetlang`](https://hub.docker.com/r/esolang/fetlang/)
@@ -83,6 +88,7 @@
 * [Fugue](https://esolangs.org/wiki/Fugue): [`esolang/fugue`](https://hub.docker.com/r/esolang/fugue/)
 * [Function](https://esolangs.org/wiki/Funciton): [`esolang/function2d`](https://hub.docker.com/r/esolang/function2d/)
 * [Functional()](https://esolangs.org/wiki/Functional()): [`esolang/functional`](https://hub.docker.com/r/esolang/functional/)
+## G
 * [Gaia](https://github.com/splcurran/Gaia): [`esolang/gaia`](https://hub.docker.com/r/esolang/gaia/)
 * [Glass](https://esolangs.org/wiki/Glass): [`esolang/glass`](https://hub.docker.com/r/esolang/glass/)
 * [GNU ed](http://www.gnu.org/software/ed/): [`esolang/ed`](https://hub.docker.com/r/esolang/ed/)
@@ -93,6 +99,7 @@
 * [goruby](https://github.com/ruby/ruby/blob/trunk/man/goruby.1): [`esolang/goruby`](https://hub.docker.com/r/esolang/goruby/)
 * [Grass](http://www.blue.sky.or.jp/grass/): [`esolang/grass`](https://hub.docker.com/r/esolang/grass/)
 * [gs2](https://github.com/nooodl/gs2): [`esolang/gs2`](https://hub.docker.com/r/esolang/gs2/)
+## H
 * [Half-Broken Car in Heavy Traffic](https://esolangs.org/wiki/Half-Broken_Car_in_Heavy_Traffic): [`esolang/hbcht`](https://hub.docker.com/r/esolang/hbcht/)
 * [Hanoi_Stack](https://github.com/JP3BGY/Hanoi_Stack/): [`esolang/hanoi_stack`](https://hub.docker.com/r/esolang/hanoi_stack/)
 * [Haskell](https://www.haskell.org/): [`esolang/haskell`](https://hub.docker.com/r/esolang/haskell/)
@@ -101,19 +108,22 @@
 * [htms](https://github.com/OinkIguana/htms): [`esolang/htms`](https://hub.docker.com/r/esolang/htms/)
 * [Husk](https://github.com/barbuz/Husk): [`esolang/husk`](https://hub.docker.com/r/esolang/husk/)
 * [HyperTorus](https://github.com/satos---jp/HyperTorus): [`esolang/hypertorus`](https://hub.docker.com/r/esolang/hypertorus/)
-## I~N
+## I
 * [ImageMagick](https://imagemagick.org/): [`esolang/imagemagick`](https://hub.docker.com/r/esolang/imagemagick/)
 * [Intel 4004 Assembly](https://github.com/CodeAbbey/intel4004-emu): [`esolang/i4004asm`](https://hub.docker.com/r/esolang/i4004asm/)
 * [INTERCAL](https://en.wikipedia.org/wiki/INTERCAL): [`esolang/intercal`](https://hub.docker.com/r/esolang/intercal/)
 * [IRC](https://esolangs.org/wiki/IRC): [`esolang/irc`](https://hub.docker.com/r/esolang/irc/)
 * [Iwashi](https://github.com/Yosshi999/iwashi-lang): [`esolang/iwashi`](https://hub.docker.com/r/esolang/iwashi/)
+## J
 * [Japt](https://github.com/ETHproductions/japt): [`esolang/japt`](https://hub.docker.com/r/esolang/japt/)
 * [Java](https://java.com/): [`esolang/java`](https://hub.docker.com/r/esolang/java/)
 * [JavaScript (Rhino)](https://developer.mozilla.org/en-US/docs/Mozilla/Projects/Rhino): [`esolang/js-rhino`](https://hub.docker.com/r/esolang/js-rhino/)
 * [Jelly](https://github.com/DennisMitchell/jelly): [`esolang/jelly`](https://hub.docker.com/r/esolang/jelly/)
 * [Jellyfish](https://github.com/iatorm/jellyfish): [`esolang/jellyfish`](https://hub.docker.com/r/esolang/jellyfish/)
 * [jq](https://stedolan.github.io/jq/): [`esolang/jq`](https://hub.docker.com/r/esolang/jq/)
+## K
 * [Kotlin](https://kotlinlang.org/): [`esolang/kotlin`](https://hub.docker.com/r/esolang/kotlin/)
+## L
 * [Labyrinth](https://github.com/m-ender/labyrinth): [`esolang/labyrinth`](https://hub.docker.com/r/esolang/labyrinth/)
 * [Lazy-K](http://homepages.cwi.nl/~tromp/cl/lazy-k.html): [`esolang/lazyk`](https://hub.docker.com/r/esolang/lazyk/)
 * [LibreOffice Calc](https://www.libreoffice.org/discover/calc/): [`esolang/calc`](https://hub.docker.com/r/esolang/calc/)
@@ -121,6 +131,7 @@
 * [Logicode](https://github.com/LogicodeLang/Logicode): [`esolang/logicode`](https://hub.docker.com/r/esolang/logicode/)
 * [LOLCODE](http://lolcode.org/): [`esolang/lolcode`](https://hub.docker.com/r/esolang/lolcode/)
 * [Lua](https://www.lua.org/): [`esolang/lua`](https://hub.docker.com/r/esolang/lua/)
+## M
 * [m4](https://www.gnu.org/software/m4/m4.html): [`esolang/m4`](https://hub.docker.com/r/esolang/m4/)
 * [Make](https://www.gnu.org/software/make/): [`esolang/make`](https://hub.docker.com/r/esolang/make/)
 * [Malbolge](https://esolangs.org/wiki/Malbolge): [`esolang/malbolge`](https://hub.docker.com/r/esolang/malbolge/)
@@ -133,15 +144,17 @@
 * [ModanShogi](https://github.com/yhara/ShogiModan): [`esolang/modanshogi`](https://hub.docker.com/r/esolang/modanshogi/)
 * [moo](https://github.com/moratorium08/moo): [`esolang/moo`](https://hub.docker.com/r/esolang/moo/)
 * [multi-reader](https://github.com/kuromunori/kusogengo): [`esolang/multi-reader`](https://hub.docker.com/r/esolang/multi-reader/)
+## N
 * [Nim](https://nim-lang.org/): [`esolang/nim-lang`](https://hub.docker.com/r/esolang/nim-lang/)
 * [Node.js](https://nodejs.org/): [`esolang/node`](https://hub.docker.com/r/esolang/node/)
 * [Nuts](https://github.com/hoge-fuga-0000/Nuts): [`esolang/nuts`](https://hub.docker.com/r/esolang/nuts/)
-## O~U
+## O
 * [O](https://jadon.io/o/): [`esolang/olang`](https://hub.docker.com/r/esolang/olang/)
 * [OCaml](http://ocaml.org/): [`esolang/ocaml`](https://hub.docker.com/r/esolang/ocaml/)
 * [Octave](https://www.gnu.org/software/octave/): [`esolang/octave`](https://hub.docker.com/r/esolang/octave/)
 * [osecpu](http://osecpu.osask.jp/wiki/): [`esolang/osecpu`](https://hub.docker.com/r/esolang/osecpu/)
 * [osecpu-aska](http://osecpu.osask.jp/wiki/): [`esolang/osecpu-aska`](https://hub.docker.com/r/esolang/osecpu-aska/)
+## P
 * [PATH](http://pathlang.sourceforge.net/): [`esolang/path`](https://hub.docker.com/r/esolang/path/)
 * [Perl](https://www.perl.org/): [`esolang/perl`](https://hub.docker.com/r/esolang/perl/)
 * [Perl 1.0](https://www.perl.org/): [`esolang/perl1`](https://hub.docker.com/r/esolang/perl1/)
@@ -157,6 +170,7 @@
 * [Python 1](https://www.python.org/): [`esolang/python1`](https://hub.docker.com/r/esolang/python1/)
 * [Python 2](https://www.python.org/): [`esolang/python2`](https://hub.docker.com/r/esolang/python2/)
 * [Python 3](https://www.python.org/): [`esolang/python3`](https://hub.docker.com/r/esolang/python3/)
+## R
 * [R](https://cran.r-project.org): [`esolang/r`](https://hub.docker.com/r/esolang/r/)
 * [Racket](https://racket-lang.org/): [`esolang/racket`](https://hub.docker.com/r/esolang/racket/)
 * [Rail](https://esolangs.org/wiki/Rail): [`esolang/rail`](https://hub.docker.com/r/esolang/rail/)
@@ -170,6 +184,7 @@
 * [Ruby 3.2.2](https://www.ruby-lang.org/): [`esolang/ruby`](https://hub.docker.com/r/esolang/ruby/)
 * [Ruby trunk](https://www.ruby-lang.org/): [`esolang/ruby-trunk`](https://hub.docker.com/r/esolang/ruby-trunk/)
 * [Rust](https://www.rust-lang.org/): [`esolang/rust`](https://hub.docker.com/r/esolang/rust/)
+## S
 * [Sceql](http://esolangs.org/wiki/Sceql): [`esolang/sceql`](https://hub.docker.com/r/esolang/sceql/)
 * [Seclusion](https://esolangs.org/wiki/Seclusion): [`esolang/seclusion`](https://hub.docker.com/r/esolang/seclusion/)
 * [sed](https://www.gnu.org/software/sed/): [`esolang/sed`](https://hub.docker.com/r/esolang/sed/)
@@ -188,6 +203,7 @@
 * [Stuck](https://esolangs.org/wiki/Stuck): [`esolang/stuck`](https://hub.docker.com/r/esolang/stuck/)
 * [Suzy](http://esolangs.org/wiki/Suzy): [`esolang/suzy`](https://hub.docker.com/r/esolang/suzy/)
 * [Swift](https://swift.org/): [`esolang/swift`](https://hub.docker.com/r/esolang/swift/)
+## T
 * [Taxi](https://bigzaphod.github.io/Taxi/): [`esolang/taxi`](https://hub.docker.com/r/esolang/taxi/)
 * [Tcl](https://www.tcl.tk): [`esolang/tcl`](https://hub.docker.com/r/esolang/tcl/)
 * [Tetris](https://sagisawa.0am.jp/tetris/): [`esolang/tetris`](https://hub.docker.com/r/esolang/tetris/)
@@ -196,18 +212,20 @@
 * [Triangularity](https://esolangs.org/wiki/Triangularity): [`esolang/triangularity`](https://hub.docker.com/r/esolang/triangularity/)
 * [TSP](https://github.com/nakario/tsp): [`esolang/tsp`](https://hub.docker.com/r/esolang/tsp/)
 * [Typhon](https://github.com/nefo-mi/Typhon): [`esolang/typhon`](https://hub.docker.com/r/esolang/typhon/)
+## U
 * [UberGenes](https://esolangs.org/wiki/UberGenes): [`esolang/ubergenes`](https://hub.docker.com/r/esolang/ubergenes/)
 * [Unicat](https://github.com/gemdude46/unicat): [`esolang/unicat`](https://hub.docker.com/r/esolang/unicat/)
 * [Unicue](https://github.com/hakatashi/unicue-lang): [`esolang/unicue`](https://hub.docker.com/r/esolang/unicue/)
 * [Unlambda](http://www.madore.org/~david/programs/unlambda/): [`esolang/unlambda`](https://hub.docker.com/r/esolang/unlambda/)
 * [Unreadable](https://esolangs.org/wiki/Unreadable): [`esolang/unreadable`](https://hub.docker.com/r/esolang/unreadable/)
-## V~Z, Numbers, Symbols, Non-Alphabets
+## V
 * [V](https://vlang.io/): [`esolang/vlang`](https://hub.docker.com/r/esolang/vlang/)
 * [V (Vim)](https://github.com/DJMcMayhem/V): [`esolang/v-vim`](https://hub.docker.com/r/esolang/v-vim/)
 * [Velato](https://github.com/rottytooth/Velato): [`esolang/velato`](https://hub.docker.com/r/esolang/velato/)
 * [Verilog (Icarus Verilog)](http://iverilog.icarus.com/): [`esolang/verilog`](https://hub.docker.com/r/esolang/verilog/)
 * [Vim](http://www.vim.org/): [`esolang/vim`](https://hub.docker.com/r/esolang/vim/)
 * [Visual Basic (.NET Core)](https://docs.microsoft.com/en-us/dotnet/visual-basic/): [`esolang/visualbasic-dotnet`](https://hub.docker.com/r/esolang/visualbasic-dotnet/)
+## W
 * [wake](http://shinh.skr.jp/wake/): [`esolang/wake`](https://hub.docker.com/r/esolang/wake/)
 * [WebAssembly Text Format](https://webassembly.github.io/spec/core/text/index.html): [`esolang/wat`](https://hub.docker.com/r/esolang/wat/)
 * [Whenever](http://www.dangermouse.net/esoteric/whenever.html): [`esolang/whenever`](https://hub.docker.com/r/esolang/whenever/)
@@ -217,13 +235,16 @@
 * [Word!CPU](https://esolangs.org/wiki/Word!CPU): [`esolang/wordcpu`](https://hub.docker.com/r/esolang/wordcpu/)
 * [Wren](http://wren.io/): [`esolang/wren`](https://hub.docker.com/r/esolang/wren/)
 * [WysiScript](http://www.zifyoip.com/wysiscript/): [`esolang/wysiscript`](https://hub.docker.com/r/esolang/wysiscript/)
+## X
 * [x86 Assembly (nasm)](https://www.nasm.us/): [`esolang/x86asm-nasm`](https://hub.docker.com/r/esolang/x86asm-nasm/)
 * [XSLT](http://saxon.sourceforge.net/): [`esolang/xslt`](https://hub.docker.com/r/esolang/xslt/)
+## Z
 * [Z80](https://sites.google.com/site/codegolfingtips/Home/z80): [`esolang/z80`](https://hub.docker.com/r/esolang/z80/)
 * [Zig](https://ziglang.org/): [`esolang/zig`](https://hub.docker.com/r/esolang/zig/)
 * [ZOMBIE](http://www.dangermouse.net/esoteric/zombie.html): [`esolang/zombie`](https://hub.docker.com/r/esolang/zombie/)
 * [Zsh (pure)](http://www.zsh.org/): [`esolang/zsh-pure`](https://hub.docker.com/r/esolang/zsh-pure/)
 * [Zucchini](https://esolangs.org/wiki/Zucchini): [`esolang/zucchini`](https://hub.docker.com/r/esolang/zucchini/)
+## Non-alphabets
 * [(?i:standback)](https://github.com/akouryy/standback): [`esolang/standback`](https://hub.docker.com/r/esolang/standback/)
 * [///](https://esolangs.org/wiki////): [`esolang/slashes`](https://hub.docker.com/r/esolang/slashes/)
 * [05AB1E](https://github.com/Adriandmen/05AB1E): [`esolang/05ab1e`](https://hub.docker.com/r/esolang/05ab1e/)
