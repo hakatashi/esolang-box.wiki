@@ -1,6 +1,7 @@
 ## Blacklisted languages
 *   ArnorldC
 *   CodeMania (whitespace is automatically trimmed from input)
+*   Dis (tritsub op does not have functional completeness... (NOTE: but malbolge crazy op has !))
 *   Doubleplusungood (whitespace is automatically trimmed from input)
 *   Gaia (whitespace is automatically trimmed from input)
 *   Haystack
