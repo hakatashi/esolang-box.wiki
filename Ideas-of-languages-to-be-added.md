@@ -118,7 +118,7 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] https://www-ps.informatik.uni-kiel.de/currywiki/
 * [x] https://github.com/lv100tomato/BubbleSortLanguage
 * ~wolframscript~ (Cannot download without login)
-* [ ] R
+* [x] R
 * [ ] Vala, Genie
 * [ ] くいなちゃん言語
 * [x] zsh
@@ -126,7 +126,7 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] Scratch https://github.com/yos1up/scratch2cpp
 * ~P++ https://wiki.php.net/pplusplus/faq~ (P++ was abandoned for (at least) the short-term plan)
 * [ ] https://github.com/edwinb/Idris2
-* [ ] Nim
+* [x] Nim
 * [ ] Julia
 * [ ] Clojure
 * [x] https://www.egison.org
@@ -138,5 +138,6 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] https://github.com/ShinySaana/baba-is-you-lang
 * [ ] Self
 * [ ] https://github.com/microsoft/power-fx
-* [ ] https://ziglang.org/
+* [x] https://ziglang.org/
 * [ ] 易语言 https://en.wikipedia.org/wiki/Easy_Programming_Language
+* [ ] Nibbles http://golfscript.com/nibbles/
