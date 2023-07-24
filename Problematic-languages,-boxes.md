@@ -1,4 +1,4 @@
-## Blacklisted languages
+## Not suitable languages for our codegolf contest
 *   ArnorldC
 *   CodeMania (whitespace is automatically trimmed from input)
 *   Dis (tritsub op does not have functional completeness... (NOTE: but malbolge crazy op has !))
