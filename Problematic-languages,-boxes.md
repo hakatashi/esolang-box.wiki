@@ -2,6 +2,7 @@
 *   ArnorldC
 *   CodeMania (whitespace is automatically trimmed from input)
 *   Dis (tritsub op does not have functional completeness... (NOTE: but malbolge crazy op has !))
+*   3var (Only one variable is available)
 *   Doubleplusungood (whitespace is automatically trimmed from input)
 *   Gaia (whitespace is automatically trimmed from input)
 *   Haystack
