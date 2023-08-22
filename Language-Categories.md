@@ -84,6 +84,70 @@ Categories are mainly based on https://esolangs.org/wiki/Category:Languages
 - sed
 - MAO
 
+## Practical languages
+### Relatively popular
+- C(GCC)
+- C#(.NET Core)
+- C#(Mono)
+- C++(Clang)
+- Crystal
+- Go
+- Java
+- JavaScript(Rhino)
+- Node.js
+- Perl
+- Perl 1.0
+- Perl 6
+- Python 1
+- Python 2
+- Python 3
+- Ruby 0.49
+- Ruby 1.8
+- Ruby 3.2.2
+- Ruby trunk
+- Rust
+- Swift
+
+### relatively minor
+- Ada(GNU GNAT)
+- APL
+- awk
+- bash(Busybox)
+- bash(Pure)
+- BiBTeX
+- cmd.exe
+- COBOL
+- Common LISP(SBCL)
+- Coq
+- Egison
+- Elixir
+- Erlang
+- F#(.NET Core)
+- FFmpeg
+- Fortran 2018
+- gnuplot
+- Haskell
+- Intel 4004 Assembly
+- jq
+- Kotlin
+- Lua
+- Make
+- Nim
+- OCaml
+- Octave
+- Powershell
+- R
+- Racket
+- TeX(Plain)
+- sed
+- SQLite
+- Vim
+- x86 Assembly
+- XSLT
+- Zig
+- Zsh(Pure)
+
+
 # Designer
 ## Made by TSGer
 - Bots (by satos---jp)
@@ -104,5 +168,6 @@ Categories are mainly based on https://esolangs.org/wiki/Category:Languages
 ## Made by KMCer //TODO
 - Apache mod_rewrite (as an esolang)
 - braintwist
+- Tetris
 - TSP
 - cyclicbrainfuck
