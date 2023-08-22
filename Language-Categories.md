@@ -97,4 +97,7 @@ Categories are according to https://esolangs.org/wiki/Category:Languages
 - (?i:standback)
 
 ## Made by KMCer
+- Apache mod_rewrite
+- braintwist
+- TSP
 // TODO
