@@ -86,20 +86,20 @@ Categories are mainly based on https://esolangs.org/wiki/Category:Languages
 
 # Designer
 ## Made by TSGer
-- Bots
-- CodeMania
-- copos
-- ExchangeIF
-- Floating
-- golfish
-- Hanoi_Stack
-- Iwashi
-- moo
-- multi-reader
-- PicFunge
-- reversed-c
-- Unicue
-- (?i:standback)
+- Bots (by satos---jp)
+- CodeMania (by Tiramister)
+- copos (by n4o847)
+- ExchangeIF (by fiord)
+- Floating (by KPCCoiL)
+- golfish (by n4o847)
+- Hanoi_Stack (by JP3BGY)
+- Iwashi (by Yosshi999)
+- moo (by moratorium08)
+- multi-reader (by kuromunori)
+- PicFunge (by Liesegang)
+- reversed-c (by cookie-s)
+- Unicue (by hakatashi)
+- (?i:standback) (by akouryy)
 
 ## Made by KMCer //TODO
 - Apache mod_rewrite (as an esolang)
