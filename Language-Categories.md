@@ -3,8 +3,12 @@ Categories are according to https://esolangs.org/wiki/Category:Languages
 
 # Paradigm
 ## Functional Paradigm
-### 
-### Esoteric languages
+### Practical //TODO
+- Haskell
+- OCaml
+- Racket
+
+### Esoteric
 - Function
 - Functional()
 - Grass
