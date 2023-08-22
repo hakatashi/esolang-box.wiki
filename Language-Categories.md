@@ -1,8 +1,8 @@
 There are categories of languages.
 Categories are according to https://esolangs.org/wiki/Category:Languages
 
-## Categories by characteristics
-### Functional esoteric languages
+# Paradigm
+## Functional esoteric languages
 - Function
 - Functional()
 - Grass
@@ -12,9 +12,11 @@ Categories are according to https://esolangs.org/wiki/Category:Languages
 - Nuts
 - Rail
 - Unlambda
-- ‫قلب‬
+- ‫قلب
 
-### Two-dimensional languages
+
+# Characteristics
+## Two-dimensional languages
 - Aheui
 - Alice
 - AsciiDots
@@ -28,14 +30,14 @@ Categories are according to https://esolangs.org/wiki/Category:Languages
 - Rail
 - `><>`
 
-### Golfing languages
+## Golfing languages
 - CJam
 - golfscript
 - gs2
 - golfish
 - Husk
 
-### Stack-Based
+## Stack-Based
 - 05AB1E
 - Aheui
 - Alice
@@ -59,10 +61,8 @@ Categories are according to https://esolangs.org/wiki/Category:Languages
 - Whitespace
 - `><>`
 
-
-
-## Categories by designer
-### Made by TSGer
+# Designer
+## Made by TSGer
 - Bots
 - CodeMania
 - copos
@@ -78,4 +78,5 @@ Categories are according to https://esolangs.org/wiki/Category:Languages
 - Unicue
 - (?i:standback)
 
-### Made by KMCer
+## Made by KMCer
+// TODO
