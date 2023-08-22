@@ -3,8 +3,19 @@ There are categories of languages.
 ## Categories by characteristics
 ### Functional esoteric languages
 ### Two-dimensional languages
+- Aheui
+- Alice
+- AsciiDots
+- Befunge
+- Cardinal
+- Cubix
+- Function
+- Hexagony
+- Labyrinth
+- Piet
+- Rail
 - `><>`
-- 
+
 ### Golfing languages
 - CJam
 - golfscript
@@ -15,6 +26,19 @@ There are categories of languages.
 
 ## Categories by designer
 ### Made by TSGer
-Unicue, moo, (?i:standback), multi-reader, ExchangeIF, CodeMania, copos, golfish, Bots, Floating, reversed-c, Hanoi_Stack, Iwashi, PicFunge
+- Bots
+- CodeMania
+- copos
+- ExchangeIF
+- Floating
+- golfish
+- Hanoi_Stack
+- Iwashi
+- moo
+- multi-reader
+- PicFunge
+- reversed-c
+- Unicue
+- (?i:standback)
 
 ### Made by KMCer
