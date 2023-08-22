@@ -101,10 +101,8 @@ Categories are mainly based on https://esolangs.org/wiki/Category:Languages
 - Unicue
 - (?i:standback)
 
-## Made by KMCer
+## Made by KMCer //TODO
 - Apache mod_rewrite (as an esolang)
 - braintwist
 - TSP
 - cyclicbrainfuck
-
-// TODO
