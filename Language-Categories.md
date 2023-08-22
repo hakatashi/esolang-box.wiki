@@ -97,8 +97,9 @@ Categories are according to https://esolangs.org/wiki/Category:Languages
 - (?i:standback)
 
 ## Made by KMCer
-- Apache mod_rewrite
+- Apache mod_rewrite (as an esolang)
 - braintwist
 - TSP
+- cyclicbrainfuck
 
 // TODO
