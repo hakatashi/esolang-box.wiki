@@ -1,5 +1,5 @@
 There are categories of languages.
-Categories are according to https://esolangs.org/wiki/Category:Languages
+Categories are mainly based on https://esolangs.org/wiki/Category:Languages
 
 # Paradigm
 ## Functional Paradigm
@@ -78,6 +78,11 @@ Categories are according to https://esolangs.org/wiki/Category:Languages
 - Starry
 - Whitespace
 - `><>`
+
+## RegExp // TODO
+- ed
+- sed
+- MAO
 
 # Designer
 ## Made by TSGer
