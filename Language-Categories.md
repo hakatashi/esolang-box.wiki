@@ -2,7 +2,9 @@ There are categories of languages.
 Categories are according to https://esolangs.org/wiki/Category:Languages
 
 # Paradigm
-## Functional esoteric languages
+## Functional Paradigm
+### 
+### Esoteric languages
 - Function
 - Functional()
 - Grass
@@ -14,6 +16,18 @@ Categories are according to https://esolangs.org/wiki/Category:Languages
 - Unlambda
 - ‫قلب
 
+# Derivatives
+## Brainfuck derivatives
+- Brainfuck(BFI)
+- Brainfuck(esomer)
+- Brainfuck(esotope)
+- braintwist
+
+## Befunge derivatives
+- Befunge-93
+- Befunge-98
+- emojifunge
+- Picfunge
 
 # Characteristics
 ## Two-dimensional languages
@@ -30,7 +44,7 @@ Categories are according to https://esolangs.org/wiki/Category:Languages
 - Rail
 - `><>`
 
-## Golfing languages
+## Golfing languages //TODO
 - CJam
 - golfscript
 - gs2
