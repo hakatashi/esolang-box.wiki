@@ -171,3 +171,9 @@ Categories are mainly based on https://esolangs.org/wiki/Category:Languages
 - Tetris
 - TSP
 - cyclicbrainfuck
+- Emojifunge
+- arithmetic
+- BubbleSortLanguage
+- ClassicMusicTheoryForProgrammer
+- mines
+- bed
