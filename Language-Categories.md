@@ -3,10 +3,17 @@ Categories are mainly based on https://esolangs.org/wiki/Category:Languages
 
 # Paradigm
 ## Functional Paradigm
-### Practical //TODO
+### Practical 
+- Common Lisp(SBCL)
+- Egison
+- Elixir
+- Erlang
 - Haskell
 - OCaml
 - Racket
+- Coq
+- F#
+- Scala
 
 ### Esoteric
 - Function
