@@ -180,13 +180,13 @@ Categories are mainly based on https://esolangs.org/wiki/Category:Languages
 
 ## Made by KMCer //TODO
 - Apache mod_rewrite (as an esolang)
-- braintwist
-- Tetris
-- TSP
-- cyclicbrainfuck
-- Emojifunge
 - arithmetic
+- bed
+- braintwist
 - BubbleSortLanguage
 - ClassicMusicTheoryForProgrammer
+- cyclicbrainfuck
+- Emojifunge
 - mines
-- bed
+- Tetris
+- TSP
