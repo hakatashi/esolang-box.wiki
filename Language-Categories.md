@@ -181,13 +181,13 @@ Including multi-paradigm languages.
 
 ## Made by KMCer //TODO
 - Apache mod_rewrite (as an esolang)
-- arithmetic
-- bed
-- braintwist
-- BubbleSortLanguage
-- ClassicMusicTheoryForProgrammer
-- cyclicbrainfuck
-- Emojifunge
-- mines
-- Tetris
-- TSP
+- arithmetic (by toyukan6)
+- bed (by hatsusato)
+- braintwist (by nakario)
+- BubbleSortLanguage (by lv100tomato)
+- ClassicMusicTheoryForProgrammer (by lv100tomato)
+- cyclicbrainfuck (by hiromimi)
+- Emojifunge (by ten986)
+- mines (by dnek)
+- Tetris (by siotouto)
+- TSP (by nakario)
