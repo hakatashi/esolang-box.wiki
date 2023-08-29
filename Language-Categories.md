@@ -49,11 +49,16 @@ Categories are mainly based on https://esolangs.org/wiki/Category:Languages
 - `><>`
 
 ## Golfing languages //TODO
+- 05AB1E
 - CJam
+- Element
 - golfscript
 - gs2
 - golfish
 - Husk
+- Japt
+- Jelly
+- MATL
 
 ## Stack-Based
 - 05AB1E
