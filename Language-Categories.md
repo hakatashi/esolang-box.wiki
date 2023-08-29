@@ -26,6 +26,7 @@ Categories are mainly based on https://esolangs.org/wiki/Category:Languages
 - Brainfuck(esomer)
 - Brainfuck(esotope)
 - braintwist
+- cyclicbrainfuck
 
 ## Befunge derivatives
 - Befunge-93
@@ -48,7 +49,7 @@ Categories are mainly based on https://esolangs.org/wiki/Category:Languages
 - Rail
 - `><>`
 
-## Golfing languages //TODO
+## Golfing languages 
 - 05AB1E
 - CJam
 - Element
