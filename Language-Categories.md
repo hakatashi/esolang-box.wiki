@@ -79,7 +79,7 @@ Categories are mainly based on https://esolangs.org/wiki/Category:Languages
 - Whitespace
 - `><>`
 
-## RegExp // TODO
+## Operating Strings // TODO
 - ed
 - sed
 - MAO
