@@ -4,6 +4,7 @@ Categories are mainly based on https://esolangs.org/wiki/Category:Languages
 # Paradigm
 ## Functional Paradigm
 ### Practical 
+Including multi-paradigm languages.
 - Common Lisp(SBCL)
 - Egison
 - Elixir
