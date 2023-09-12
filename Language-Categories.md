@@ -96,7 +96,10 @@ Including multi-paradigm languages.
 ## Operating Strings // TODO
 - ed
 - sed
+- Make
 - MAO
+- Vim
+- wake
 
 ## Practical languages
 ### Relatively popular
