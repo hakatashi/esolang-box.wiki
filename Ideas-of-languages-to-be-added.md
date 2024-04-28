@@ -143,7 +143,7 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] Nibbles http://golfscript.com/nibbles/
 * [ ] BASIC
 * [ ] 10進BASIC
-* [ ] Nibbles http://golfscript.com/nibbles/
+* [ ] Nibbles http://golfscript.com/nibbles/ https://docs.google.com/spreadsheets/d/1HXyOXt5bKwhKWXruzUvfMFHQtBxfZQ0047W7VVObnXI/edit#gid=408033513
 * [ ] Pascal
 * [ ] bc
 * [ ] dc
