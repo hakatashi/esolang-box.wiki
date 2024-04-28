@@ -147,3 +147,4 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] Pascal
 * [ ] bc
 * [ ] dc
+* [ ] Юᓂ곧⎔ https://github.com/hornc/-
