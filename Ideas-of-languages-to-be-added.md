@@ -141,3 +141,5 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [x] https://ziglang.org/
 * [ ] 易语言 https://en.wikipedia.org/wiki/Easy_Programming_Language
 * [ ] Nibbles http://golfscript.com/nibbles/
+* [ ] BASIC
+* [ ] 10進BASIC
