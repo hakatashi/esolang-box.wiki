@@ -148,3 +148,4 @@ https://en.wikipedia.org/wiki/Non-English-based_programming_languages
 * [ ] bc
 * [ ] dc
 * [ ] Юᓂ곧⎔ https://github.com/hornc/-
+* [ ] Mojo
